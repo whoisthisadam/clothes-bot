@@ -1,0 +1,12 @@
+[Unit]
+Description=Clothing catalog stock monitor (Telegram bot)
+After=network-online.target
+
+[Service]
+WorkingDirectory=/opt/clothes-bot
+ExecStart=/usr/bin/python3 /opt/clothes-bot/bot.py
+Restart=always
+RestartSec=30
+
+[Install]
+WantedBy=multi-user.target
